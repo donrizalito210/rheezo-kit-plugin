@@ -21,3 +21,5 @@ Load Rheezo Kit as an instrument, stay on bank A, and play the pads in Pad Perfo
 MPC OS 3.10.1 or later with External Plugin Support enabled. Instrument plugin: it does not run on MPC Sample.
 
 Free closed-source plugin by Rheezo — Instagram @RHEEZO.
+
+donrizalito210 is Rheezo's own GitHub account; Rheezo publishes his plugins here.
